@@ -1,0 +1,157 @@
+{
+    "error": false,
+    "message": "success",
+    "count": 4,
+    "response": [
+        {
+            "id": 87,
+            "bannerId": 143,
+            "section": "Home",
+            "platform": "web",
+            "order": 1,
+            "banner": {
+                "id": 143,
+                "urls": [
+                    {
+                        "fileName": "banner/c7481fa8-6735-5ee5-ba69-896cc51f3ae4-banner.jpg",
+                        "fileType": "image/jpeg",
+                        "fileData": null,
+                        "fileUrl": "https://supertal-bucket.s3.amazonaws.com/banner/c7481fa8-6735-5ee5-ba69-896cc51f3ae4-banner.jpg"
+                    }
+                ],
+                "banner_dev_name": "Dear June",
+                "is_active": 1,
+                "author": "cmgj2vxn6001vyvc3p70dirv0",
+                "meta_data": {
+                    "platform": "web",
+                    "collection": "CL0,CL1,CL2,CL3"
+                },
+                "publish_date": "2026-06-05T11:25:44.315Z",
+                "end_date": "2026-06-30T18:58:44.315Z",
+                "section": null,
+                "banner_url": "https://yenehealth.com/telehealth?th_step=0",
+                "banner_texts": null,
+                "coupon_code": null,
+                "offers": "[]",
+                "platform": "web",
+                "description": "Dear June",
+                "button_name": "Dear June",
+                "createdAt": "2026-06-05T11:23:06.180Z",
+                "updatedAt": "2026-06-05T11:23:06.180Z"
+            }
+        },
+        {
+            "id": 88,
+            "bannerId": 144,
+            "section": "Home",
+            "platform": "web",
+            "order": 2,
+            "banner": {
+                "id": 144,
+                "urls": [
+                    {
+                        "fileName": "banner/a104589c-b596-5973-a756-0ee75cb15ca0-banner.jpg",
+                        "fileType": "image/jpeg",
+                        "fileData": null,
+                        "fileUrl": "https://supertal-bucket.s3.amazonaws.com/banner/a104589c-b596-5973-a756-0ee75cb15ca0-banner.jpg"
+                    }
+                ],
+                "banner_dev_name": "Discount Alert",
+                "is_active": 1,
+                "author": "cmgj2vxn6001vyvc3p70dirv0",
+                "meta_data": {
+                    "platform": "web",
+                    "collection": "CL0,CL1,CL2,CL3"
+                },
+                "publish_date": "2026-06-19T08:23:11.914Z",
+                "end_date": "2026-06-30T08:20:11.914Z",
+                "section": null,
+                "banner_url": "https://yenehealth.com/product-details/natures-bounty-hair--skin-and-nails-biotin-gummie/6500",
+                "banner_texts": null,
+                "coupon_code": null,
+                "offers": "[]",
+                "platform": "web",
+                "description": "Discount Alert",
+                "button_name": "Discount Alert",
+                "createdAt": "2026-06-19T08:22:49.416Z",
+                "updatedAt": "2026-06-19T08:22:49.416Z"
+            }
+        },
+        {
+            "id": 83,
+            "bannerId": 139,
+            "section": "Home",
+            "platform": "web",
+            "order": 3,
+            "banner": {
+                "id": 139,
+                "urls": [
+                    {
+                        "fileName": "banner/ef1ee05c-92c4-516b-a39e-a5953230d7e2-banner.jpg",
+                        "fileType": "image/jpeg",
+                        "fileData": null,
+                        "fileUrl": "https://supertal-bucket.s3.amazonaws.com/banner/ef1ee05c-92c4-516b-a39e-a5953230d7e2-banner.jpg"
+                    }
+                ],
+                "banner_dev_name": "Baby Formula ",
+                "is_active": 1,
+                "author": "cmgj2vxn6001vyvc3p70dirv0",
+                "meta_data": {
+                    "platform": "web",
+                    "collection": "CL0,CL1,CL2,CL3"
+                },
+                "publish_date": "2026-05-27T11:12:25.951Z",
+                "end_date": "2026-06-30T10:50:25.951Z",
+                "section": null,
+                "banner_url": "https://yenehealth.com/product-details/gaullac-1-infant-formula/6486",
+                "banner_texts": null,
+                "coupon_code": null,
+                "offers": "[]",
+                "platform": "web",
+                "description": "Baby Formula",
+                "button_name": "Baby Formula",
+                "createdAt": "2026-05-27T11:11:11.884Z",
+                "updatedAt": "2026-05-27T11:11:11.884Z"
+            }
+        },
+        {
+            "id": 48,
+            "bannerId": 104,
+            "section": "Home",
+            "platform": "web",
+            "order": 4,
+            "banner": {
+                "id": 104,
+                "urls": [
+                    {
+                        "fileName": "banner/f94102d7-e3bc-52f6-80c8-2cb3160bc224-4.jpg",
+                        "fileType": "image/jpeg",
+                        "fileData": null,
+                        "fileUrl": "https://supertal-bucket.s3.amazonaws.com/banner/f94102d7-e3bc-52f6-80c8-2cb3160bc224-4.jpg"
+                    }
+                ],
+                "banner_dev_name": "Tilla",
+                "is_active": 1,
+                "author": "cmgj2vxn6001vyvc3p70dirv0",
+                "meta_data": {
+                    "banner_name": "Tilla",
+                    "banner_dev_name": "Tilla",
+                    "platform": "web",
+                    "collection": "CL0,CL1,CL2,CL3"
+                },
+                "publish_date": "2026-04-28T06:52:08.000Z",
+                "end_date": "2026-06-29T21:42:08.000Z",
+                "section": "[\"Home\"]",
+                "banner_url": "https://yenehealth.com/search-results?q=tilla&sort=",
+                "banner_texts": null,
+                "coupon_code": "undefined",
+                "offers": "null",
+                "platform": "web",
+                "description": "Tilla",
+                "button_name": "Tilla",
+                "createdAt": "2025-12-23T21:43:33.260Z",
+                "updatedAt": "2025-12-23T21:43:33.260Z"
+            }
+        }
+    ]
+}

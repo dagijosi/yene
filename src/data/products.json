@@ -1,0 +1,2307 @@
+[
+    {
+        "id": 5746,
+        "sku": "A000287",
+        "name": "Test",
+        "description": "-",
+        "description_html": null,
+        "retail_price": null,
+        "company_supply_price": null,
+        "tax_rate": null,
+        "tax_name": null,
+        "product_type": "Variable",
+        "product_brand": "A&Z Pharmaceutical",
+        "product_tags": null,
+        "product_suppliers": null,
+        "product_code": null,
+        "supplier_code": null,
+        "usage": "",
+        "is_bundle": false,
+        "is_featured": false,
+        "is_deliverable": true,
+        "vendor": "YeneHealth",
+        "require_serial": true,
+        "require_prescription": false,
+        "track_inventory": true,
+        "active": true,
+        "created_by": null,
+        "updated_by": null,
+        "created_at": "2024-06-19T08:56:14.414Z",
+        "updated_at": "2026-06-26T06:42:22.426Z",
+        "rating": 3,
+        "delete": false,
+        "localization": [
+            {
+                "language": "English",
+                "product_variants": [
+                    {
+                        "description": ""
+                    }
+                ]
+            }
+        ],
+        "seo_title": null,
+        "seo_keywords": null,
+        "seo_img_alt": null,
+        "seo_summary": null,
+        "seo_content": null,
+        "product_meta_description": null,
+        "product_meta_keywords": null,
+        "seo_original_url": null,
+        "seo_canonical_url": null,
+        "product_tag": [
+            {
+                "slug": "-applicator",
+                "title": "#applicator",
+                "description": "#applicator",
+                "count": 0,
+                "createdAt": "2025-03-25T07:37:46.000Z",
+                "categoryId": null
+            },
+            {
+                "slug": "-kimonoswirl",
+                "title": "#kimonoswirl",
+                "description": "#kimonoswirl",
+                "count": 0,
+                "createdAt": "2025-03-25T07:54:21.000Z",
+                "categoryId": null
+            },
+            {
+                "slug": "-latexcondom",
+                "title": "#latexcondom",
+                "description": "#latexcondom",
+                "count": 0,
+                "createdAt": "2025-03-25T07:54:21.000Z",
+                "categoryId": null
+            },
+            {
+                "slug": "-ultra",
+                "title": "#ultra",
+                "description": "#ultra",
+                "count": 0,
+                "createdAt": "2025-03-24T13:58:08.000Z",
+                "categoryId": null
+            },
+            {
+                "slug": "-waterbased",
+                "title": "#waterbased",
+                "description": "#waterbased",
+                "count": 0,
+                "createdAt": "2025-03-25T07:54:21.000Z",
+                "categoryId": null
+            }
+        ],
+        "product_variants": [
+            {
+                "id": 5448,
+                "sku": "A0002870013002800180009",
+                "initial_sku": "A000287",
+                "description": null,
+                "description_html": null,
+                "retail_price": 1,
+                "discounted_price": null,
+                "additionalDetails": null,
+                "createdAt": "2024-06-19T08:56:14.414Z",
+                "updatedAt": "2026-03-12T14:25:34.428Z",
+                "localization": [],
+                "isPublishedToTelegram": false,
+                "isPublishedToMobile": false,
+                "status": true,
+                "productStocks": [
+                    {
+                        "id": 534,
+                        "product_id": null,
+                        "sku": "A0002870013002800180009",
+                        "store_id": 4,
+                        "quantity": 3,
+                        "reserved": 0,
+                        "in_transit_orders": 499,
+                        "in_transit_transfers": 0,
+                        "requires_sync": false,
+                        "zoorya_tenant": "YeneHealth",
+                        "zoorya_product_id": 4303,
+                        "zoorya_linked_at": "2026-05-25T06:39:46.809Z",
+                        "zoorya_last_synced_at": null,
+                        "zoorya_last_synced_price": null,
+                        "zoorya_last_synced_qty": null,
+                        "created_at": "2024-06-19T08:56:14.414Z",
+                        "updated_at": "2026-06-26T06:42:37.588Z",
+                        "created_by": null,
+                        "updated_by": null,
+                        "status": true
+                    },
+                    {
+                        "id": 1350,
+                        "product_id": null,
+                        "sku": "A0002870013002800180009",
+                        "store_id": 7,
+                        "quantity": 0,
+                        "reserved": 0,
+                        "in_transit_orders": 0,
+                        "in_transit_transfers": 0,
+                        "requires_sync": false,
+                        "zoorya_tenant": null,
+                        "zoorya_product_id": null,
+                        "zoorya_linked_at": null,
+                        "zoorya_last_synced_at": null,
+                        "zoorya_last_synced_price": null,
+                        "zoorya_last_synced_qty": null,
+                        "created_at": "2026-04-07T09:40:27.643Z",
+                        "updated_at": "2026-06-26T06:42:37.623Z",
+                        "created_by": null,
+                        "updated_by": null,
+                        "status": false
+                    },
+                    {
+                        "id": 1358,
+                        "product_id": null,
+                        "sku": "A0002870013002800180009",
+                        "store_id": 15,
+                        "quantity": 0,
+                        "reserved": 0,
+                        "in_transit_orders": 0,
+                        "in_transit_transfers": 0,
+                        "requires_sync": false,
+                        "zoorya_tenant": null,
+                        "zoorya_product_id": null,
+                        "zoorya_linked_at": null,
+                        "zoorya_last_synced_at": null,
+                        "zoorya_last_synced_price": null,
+                        "zoorya_last_synced_qty": null,
+                        "created_at": "2026-04-07T09:42:12.409Z",
+                        "updated_at": "2026-06-26T06:42:37.635Z",
+                        "created_by": null,
+                        "updated_by": null,
+                        "status": false
+                    }
+                ],
+                "images": [
+                    {
+                        "id": 248201,
+                        "sku_code": "A0002870013002800180009",
+                        "image_key": "products/A000287001300280018/A000287001300280018_7f0ea6ac-679e-4c5d-bd3f-ab9f8c2c3e1d.jpg",
+                        "image_category": null,
+                        "image_type": null,
+                        "image_code": "7f0ea6ac-679e-4c5d-bd3f-ab9f8c2c3e1d",
+                        "image_order_key": 1,
+                        "status": 1,
+                        "createdAt": "2024-06-19T08:56:15.618Z",
+                        "updatedAt": "2024-06-19T08:56:15.618Z"
+                    },
+                    {
+                        "id": 248202,
+                        "sku_code": "A0002870013002800180009",
+                        "image_key": "products/A000287001300280018/A000287001300280018_4ae25bce-882b-47da-b0ae-d3b286a588bf.jpg",
+                        "image_category": null,
+                        "image_type": null,
+                        "image_code": "4ae25bce-882b-47da-b0ae-d3b286a588bf",
+                        "image_order_key": 2,
+                        "status": 1,
+                        "createdAt": "2024-06-19T08:56:15.623Z",
+                        "updatedAt": "2024-06-19T08:56:15.623Z"
+                    }
+                ]
+            }
+        ],
+        "product_bundle": [],
+        "product_subscription": null,
+        "categories": [
+            {
+                "id": 44,
+                "name": "Mommy & Baby",
+                "description": "",
+                "image": "https://supertal-bucket.s3.amazonaws.com/c073573d-2915-5bf4-b1a0-20e158e7cfdf.png",
+                "createdAt": "2023-12-28T12:13:10.000Z",
+                "updatedAt": "2024-05-02T13:41:57.999Z"
+            },
+            {
+                "id": 66,
+                "name": "Sexual Health",
+                "description": "Sexual Health",
+                "image": "https://supertal-bucket.s3.amazonaws.com/1e9d71a1-fee8-5c4a-8ca4-ec8680cb8378.png",
+                "createdAt": "2024-01-03T05:28:16.000Z",
+                "updatedAt": "2024-05-02T13:42:33.710Z"
+            },
+            {
+                "id": 88,
+                "name": "Menstrual & Feminine Care",
+                "description": "Menstrual & Feminine Care",
+                "image": "https://supertal-bucket.s3.amazonaws.com/286c2e0f-4201-5cb7-a29e-3de3ac175b25.png",
+                "createdAt": "2024-02-24T07:18:30.000Z",
+                "updatedAt": "2024-05-02T13:43:11.492Z"
+            },
+            {
+                "id": 111,
+                "name": "Cough Cold and Flu",
+                "description": "Cough Cold and Flu",
+                "image": "https://supertal-bucket.s3.amazonaws.com/9c23a70f-d62b-5993-8892-c83ae5c4302c.png",
+                "createdAt": "2024-04-23T08:55:06.862Z",
+                "updatedAt": "2024-05-02T13:41:03.630Z"
+            },
+            {
+                "id": 113,
+                "name": "Services",
+                "description": "Services",
+                "image": "https://supertal-bucket.s3.amazonaws.com/b0bd6155-0277-55f8-8afe-0e617318a270.png",
+                "createdAt": "2024-05-23T08:58:28.808Z",
+                "updatedAt": "2024-06-19T06:47:12.791Z"
+            }
+        ],
+        "ProductSubCategory": [
+            {
+                "id": 57,
+                "name": "Hair Care",
+                "description": "-",
+                "image": "https://supertal-bucket.s3.amazonaws.com/388fcc9e-4c62-5548-a0fe-5097c39bcfbe.png",
+                "categoryId": 33,
+                "createdAt": "2024-03-15T06:46:47.000Z",
+                "updatedAt": "2024-05-02T07:11:52.205Z",
+                "productId": 5590
+            },
+            {
+                "id": 59,
+                "name": "Spa Packages",
+                "description": "-",
+                "image": "https://supertal-bucket.s3.amazonaws.com/96cecf72-026a-5468-8f07-4b87405e4757.png",
+                "categoryId": 33,
+                "createdAt": "2024-03-15T06:47:37.000Z",
+                "updatedAt": "2024-05-02T11:30:38.959Z",
+                "productId": 5458
+            }
+        ],
+        "alreadyInWishlist": false
+    },
+    {
+        "id": 6500,
+        "sku": "VR00874",
+        "name": "Natures Bounty Hair, Skin and Nails Biotin Gummie",
+        "description": "Support your daily wellness with delicious mixed berry and raspberry-flavored gummies. Formulated with over 10 essential vitamins and minerals, these gummies help support energy metabolism, immune health, bone strength, healthy skin, hair, and nails. \nThey contain Vitamins A, C, D, E, B-complex vitamins, Zinc, Calcium, Biotin, and Collagen, making them an easy and tasty addition to your daily routine. ",
+        "description_html": "<ul><li>Support your daily wellness with delicious mixed berry and raspberry-flavored gummies. Formulated with over 10 essential vitamins and minerals, these gummies help support energy metabolism, immune health, bone strength, healthy skin, hair, and nails.&nbsp;</li><li>They contain Vitamins A, C, D, E, B-complex vitamins, Zinc, Calcium, Biotin, and Collagen, making them an easy and tasty addition to your daily routine.&nbsp;</li></ul>",
+        "retail_price": null,
+        "company_supply_price": null,
+        "tax_rate": null,
+        "tax_name": null,
+        "product_type": "Variable",
+        "product_brand": null,
+        "product_tags": null,
+        "product_suppliers": null,
+        "product_code": null,
+        "supplier_code": null,
+        "usage": "",
+        "is_bundle": false,
+        "is_featured": true,
+        "is_deliverable": true,
+        "vendor": "YeneHealth",
+        "require_serial": true,
+        "require_prescription": false,
+        "track_inventory": true,
+        "active": true,
+        "created_by": null,
+        "updated_by": null,
+        "created_at": "2026-06-16T11:16:50.347Z",
+        "updated_at": "2026-06-19T07:22:51.396Z",
+        "rating": 0,
+        "delete": false,
+        "localization": [],
+        "seo_title": null,
+        "seo_keywords": null,
+        "seo_img_alt": null,
+        "seo_summary": null,
+        "seo_content": null,
+        "product_meta_description": null,
+        "product_meta_keywords": null,
+        "seo_original_url": null,
+        "seo_canonical_url": null,
+        "product_tag": [
+            {
+                "slug": "-healthylifestyle",
+                "title": "#HealthyLifestyle",
+                "description": "#HealthyLifestyle",
+                "count": 0,
+                "createdAt": "2026-06-16T11:16:50.000Z",
+                "categoryId": null
+            },
+            {
+                "slug": "-naturesbounty",
+                "title": "#naturesbounty",
+                "description": "#naturesbounty",
+                "count": 0,
+                "createdAt": "2025-03-12T09:01:18.000Z",
+                "categoryId": null
+            },
+            {
+                "slug": "-womensmultivitamin",
+                "title": "#WomensMultivitamin ",
+                "description": "#WomensMultivitamin ",
+                "count": 0,
+                "createdAt": "2026-06-16T11:16:50.000Z",
+                "categoryId": null
+            }
+        ],
+        "product_variants": [
+            {
+                "id": 6260,
+                "sku": "VR008740034",
+                "initial_sku": "VR00874",
+                "description": null,
+                "description_html": null,
+                "retail_price": 3000,
+                "discounted_price": 3000,
+                "additionalDetails": null,
+                "createdAt": "2026-06-16T11:17:35.912Z",
+                "updatedAt": "2026-06-23T08:00:23.794Z",
+                "localization": null,
+                "isPublishedToTelegram": false,
+                "isPublishedToMobile": false,
+                "status": true,
+                "productStocks": [
+                    {
+                        "id": 1414,
+                        "product_id": null,
+                        "sku": "VR008740034",
+                        "store_id": 4,
+                        "quantity": 1,
+                        "reserved": 0,
+                        "in_transit_orders": 2,
+                        "in_transit_transfers": 0,
+                        "requires_sync": false,
+                        "zoorya_tenant": null,
+                        "zoorya_product_id": null,
+                        "zoorya_linked_at": null,
+                        "zoorya_last_synced_at": null,
+                        "zoorya_last_synced_price": null,
+                        "zoorya_last_synced_qty": null,
+                        "created_at": "2026-06-16T11:29:48.375Z",
+                        "updated_at": "2026-06-24T07:57:42.625Z",
+                        "created_by": null,
+                        "updated_by": null,
+                        "status": true
+                    },
+                    {
+                        "id": 1413,
+                        "product_id": null,
+                        "sku": "VR008740034",
+                        "store_id": 25,
+                        "quantity": 2,
+                        "reserved": 0,
+                        "in_transit_orders": 0,
+                        "in_transit_transfers": 0,
+                        "requires_sync": false,
+                        "zoorya_tenant": "YenePharmacy",
+                        "zoorya_product_id": 1466,
+                        "zoorya_linked_at": "2026-06-19T07:15:50.314Z",
+                        "zoorya_last_synced_at": "2026-06-26T10:00:37.083Z",
+                        "zoorya_last_synced_price": 3000,
+                        "zoorya_last_synced_qty": 2,
+                        "created_at": "2026-06-16T11:18:08.587Z",
+                        "updated_at": "2026-06-26T10:00:37.084Z",
+                        "created_by": null,
+                        "updated_by": null,
+                        "status": true
+                    }
+                ],
+                "images": [
+                    {
+                        "id": 249784,
+                        "sku_code": "VR008740034",
+                        "image_key": "product_variant_image/728ed946-2eb3-5337-a82d-29dd670428b6-2026Y.png",
+                        "image_category": "product",
+                        "image_type": "image/png",
+                        "image_code": "4c84497a-a9d7-462e-9a0e-fcbbdae17045",
+                        "image_order_key": 0,
+                        "status": 1,
+                        "createdAt": "2026-06-16T11:17:46.102Z",
+                        "updatedAt": "2026-06-16T11:17:46.102Z"
+                    }
+                ]
+            }
+        ],
+        "product_bundle": [],
+        "product_subscription": null,
+        "categories": [
+            {
+                "id": 99,
+                "name": "Vitamins and Supplements",
+                "description": "Vitamins & Supplements",
+                "image": "https://supertal-bucket.s3.amazonaws.com/8d639e6a-1fee-5406-ace5-e4a9a2161362.png",
+                "createdAt": "2024-02-24T07:19:11.000Z",
+                "updatedAt": "2024-05-02T13:42:31.678Z"
+            }
+        ],
+        "ProductSubCategory": [
+            {
+                "id": 79,
+                "name": "Supplements",
+                "description": "-",
+                "image": "https://supertal-bucket.s3.amazonaws.com/dea9dc6c-95fd-5fe2-83aa-a4eaf3f4d8bf.png",
+                "categoryId": 99,
+                "createdAt": "2024-03-15T07:03:49.000Z",
+                "updatedAt": "2024-04-30T14:28:46.870Z",
+                "productId": 5490
+            },
+            {
+                "id": 80,
+                "name": "Vitamins",
+                "description": "-",
+                "image": "https://supertal-bucket.s3.amazonaws.com/9b9b6526-5298-5b0c-b189-b07246707896.png",
+                "categoryId": 99,
+                "createdAt": "2024-03-15T07:04:29.000Z",
+                "updatedAt": "2024-04-30T14:29:45.099Z",
+                "productId": 5568
+            }
+        ],
+        "alreadyInWishlist": false
+    },
+    {
+        "id": 6499,
+        "sku": "VR00873",
+        "name": "One a day Womens  50+ Complete Multivitamin ",
+        "description": "Support your health after 50 with One A Day Women's 50+ Complete Multivitamin. Specially formulated for women aged 50 and older, this daily multivitamin provides essential vitamins and minerals to help support heart health, bone strength, immune function, eye health, brain function, and energy metabolism. \nWith key nutrients including Vitamins A, C, D, E, B-complex vitamins, calcium, magnesium, and zinc, it's an easy way to help meet your daily nutritional needs.",
+        "description_html": "<ul><li>Support your health after 50 with One A Day Women's 50+ Complete Multivitamin. Specially formulated for women aged 50 and older, this daily multivitamin provides essential vitamins and minerals to help support heart health, bone strength, immune function, eye health, brain function, and energy metabolism.&nbsp;</li><li>With key nutrients including Vitamins A, C, D, E, B-complex vitamins, calcium, magnesium, and zinc, it's an easy way to help meet your daily nutritional needs.</li></ul>",
+        "retail_price": 0,
+        "company_supply_price": 0,
+        "tax_rate": null,
+        "tax_name": null,
+        "product_type": "Variable",
+        "product_brand": null,
+        "product_tags": null,
+        "product_suppliers": null,
+        "product_code": null,
+        "supplier_code": null,
+        "usage": "",
+        "is_bundle": false,
+        "is_featured": false,
+        "is_deliverable": true,
+        "vendor": "YeneHealth",
+        "require_serial": true,
+        "require_prescription": false,
+        "track_inventory": true,
+        "active": true,
+        "created_by": null,
+        "updated_by": null,
+        "created_at": "2026-06-16T09:34:15.004Z",
+        "updated_at": "2026-06-16T09:34:15.004Z",
+        "rating": 0,
+        "delete": false,
+        "localization": [],
+        "seo_title": null,
+        "seo_keywords": null,
+        "seo_img_alt": null,
+        "seo_summary": null,
+        "seo_content": null,
+        "product_meta_description": null,
+        "product_meta_keywords": null,
+        "seo_original_url": null,
+        "seo_canonical_url": null,
+        "product_tag": [
+            {
+                "slug": "-healthyaging",
+                "title": "#HealthyAging",
+                "description": "#HealthyAging",
+                "count": 0,
+                "createdAt": "2026-06-16T09:34:15.000Z",
+                "categoryId": null
+            },
+            {
+                "slug": "-multivitamin",
+                "title": "#multivitamin",
+                "description": "#multivitamin",
+                "count": 0,
+                "createdAt": "2024-11-29T07:33:27.000Z",
+                "categoryId": null
+            },
+            {
+                "slug": "-oneaday",
+                "title": "#oneaday",
+                "description": "#oneaday",
+                "count": 0,
+                "createdAt": "2025-03-12T12:02:27.000Z",
+                "categoryId": null
+            },
+            {
+                "slug": "-womenover50-",
+                "title": "#WomenOver50+",
+                "description": "#WomenOver50+",
+                "count": 0,
+                "createdAt": "2026-06-16T09:34:15.000Z",
+                "categoryId": null
+            },
+            {
+                "slug": "-womenshealth",
+                "title": "#womenshealth",
+                "description": "#womenshealth",
+                "count": 0,
+                "createdAt": "2025-03-24T11:51:24.000Z",
+                "categoryId": null
+            }
+        ],
+        "product_variants": [
+            {
+                "id": 6259,
+                "sku": "VR0087302660034",
+                "initial_sku": "VR00873",
+                "description": null,
+                "description_html": null,
+                "retail_price": 6760,
+                "discounted_price": null,
+                "additionalDetails": null,
+                "createdAt": "2026-06-16T09:37:56.769Z",
+                "updatedAt": "2026-06-16T10:53:41.278Z",
+                "localization": null,
+                "isPublishedToTelegram": false,
+                "isPublishedToMobile": false,
+                "status": true,
+                "productStocks": [
+                    {
+                        "id": 1412,
+                        "product_id": null,
+                        "sku": "VR0087302660034",
+                        "store_id": 25,
+                        "quantity": 2,
+                        "reserved": 0,
+                        "in_transit_orders": 0,
+                        "in_transit_transfers": 0,
+                        "requires_sync": false,
+                        "zoorya_tenant": "YenePharmacy",
+                        "zoorya_product_id": 1508,
+                        "zoorya_linked_at": "2026-06-16T10:53:41.276Z",
+                        "zoorya_last_synced_at": "2026-06-26T10:00:37.117Z",
+                        "zoorya_last_synced_price": 6760,
+                        "zoorya_last_synced_qty": 2,
+                        "created_at": "2026-06-16T10:47:46.227Z",
+                        "updated_at": "2026-06-26T10:00:37.118Z",
+                        "created_by": null,
+                        "updated_by": null,
+                        "status": true
+                    }
+                ],
+                "images": [
+                    {
+                        "id": 249785,
+                        "sku_code": "VR0087302660034",
+                        "image_key": "product_variant_image/8332e6c2-eaaf-554e-b3ae-ad5029a4ad5b-2026Y.png",
+                        "image_category": "product",
+                        "image_type": "image/png",
+                        "image_code": "8a8da279-14ff-41f5-a6d4-392f6f0a9159",
+                        "image_order_key": 0,
+                        "status": 1,
+                        "createdAt": "2026-06-16T11:22:19.672Z",
+                        "updatedAt": "2026-06-16T11:22:19.672Z"
+                    }
+                ]
+            }
+        ],
+        "product_bundle": [],
+        "product_subscription": null,
+        "categories": [
+            {
+                "id": 99,
+                "name": "Vitamins and Supplements",
+                "description": "Vitamins & Supplements",
+                "image": "https://supertal-bucket.s3.amazonaws.com/8d639e6a-1fee-5406-ace5-e4a9a2161362.png",
+                "createdAt": "2024-02-24T07:19:11.000Z",
+                "updatedAt": "2024-05-02T13:42:31.678Z"
+            }
+        ],
+        "ProductSubCategory": [
+            {
+                "id": 79,
+                "name": "Supplements",
+                "description": "-",
+                "image": "https://supertal-bucket.s3.amazonaws.com/dea9dc6c-95fd-5fe2-83aa-a4eaf3f4d8bf.png",
+                "categoryId": 99,
+                "createdAt": "2024-03-15T07:03:49.000Z",
+                "updatedAt": "2024-04-30T14:28:46.870Z",
+                "productId": 5490
+            },
+            {
+                "id": 80,
+                "name": "Vitamins",
+                "description": "-",
+                "image": "https://supertal-bucket.s3.amazonaws.com/9b9b6526-5298-5b0c-b189-b07246707896.png",
+                "categoryId": 99,
+                "createdAt": "2024-03-15T07:04:29.000Z",
+                "updatedAt": "2024-04-30T14:29:45.099Z",
+                "productId": 5568
+            }
+        ],
+        "alreadyInWishlist": false
+    },
+    {
+        "id": 5991,
+        "sku": "VR00462",
+        "name": "One a day Womens Complete Multivitamin Tablet ",
+        "description": "One A Day Women's Complete Multivitamin  empowers women who prioritize their health. This comprehensive multivitamin is expertly formulated to support key areas of women's health, including bone strength, robust immune function, radiant skin, a healthy heart, and sustained physical energy by efficiently converting food into fuel. With One A Day, you can nourish your body from the inside out, helping you live your best, most vibrant life.",
+        "description_html": null,
+        "retail_price": 0,
+        "company_supply_price": 0,
+        "tax_rate": null,
+        "tax_name": null,
+        "product_type": "Variable",
+        "product_brand": null,
+        "product_tags": null,
+        "product_suppliers": null,
+        "product_code": null,
+        "supplier_code": null,
+        "usage": "",
+        "is_bundle": false,
+        "is_featured": false,
+        "is_deliverable": true,
+        "vendor": "YeneHealth",
+        "require_serial": true,
+        "require_prescription": false,
+        "track_inventory": true,
+        "active": true,
+        "created_by": null,
+        "updated_by": null,
+        "created_at": "2025-03-12T12:02:27.176Z",
+        "updated_at": "2026-06-16T09:19:32.376Z",
+        "rating": 0,
+        "delete": false,
+        "localization": [],
+        "seo_title": null,
+        "seo_keywords": null,
+        "seo_img_alt": null,
+        "seo_summary": null,
+        "seo_content": null,
+        "product_meta_description": null,
+        "product_meta_keywords": null,
+        "seo_original_url": null,
+        "seo_canonical_url": null,
+        "product_tag": [
+            {
+                "slug": "-immunity",
+                "title": "#immunity",
+                "description": "#immunity",
+                "count": 0,
+                "createdAt": "2025-02-05T12:09:55.000Z",
+                "categoryId": null
+            },
+            {
+                "slug": "-multivitamin",
+                "title": "#multivitamin",
+                "description": "#multivitamin",
+                "count": 0,
+                "createdAt": "2024-11-29T07:33:27.000Z",
+                "categoryId": null
+            },
+            {
+                "slug": "-oneaday",
+                "title": "#oneaday",
+                "description": "#oneaday",
+                "count": 0,
+                "createdAt": "2025-03-12T12:02:27.000Z",
+                "categoryId": null
+            },
+            {
+                "slug": "-selfcare",
+                "title": "#selfcare",
+                "description": "#selfcare",
+                "count": 0,
+                "createdAt": "2024-11-19T13:44:39.000Z",
+                "categoryId": null
+            },
+            {
+                "slug": "-women",
+                "title": "#women",
+                "description": "#women",
+                "count": 0,
+                "createdAt": "2024-11-29T07:33:27.000Z",
+                "categoryId": null
+            }
+        ],
+        "product_variants": [
+            {
+                "id": 5770,
+                "sku": "VR0046202660034",
+                "initial_sku": "VR00462",
+                "description": null,
+                "description_html": null,
+                "retail_price": 6760,
+                "discounted_price": null,
+                "additionalDetails": null,
+                "createdAt": "2025-03-12T12:02:51.412Z",
+                "updatedAt": "2026-06-16T09:19:25.008Z",
+                "localization": [],
+                "isPublishedToTelegram": false,
+                "isPublishedToMobile": false,
+                "status": true,
+                "productStocks": [
+                    {
+                        "id": 870,
+                        "product_id": null,
+                        "sku": "VR0046202660034",
+                        "store_id": 25,
+                        "quantity": 1,
+                        "reserved": 0,
+                        "in_transit_orders": 0,
+                        "in_transit_transfers": 0,
+                        "requires_sync": false,
+                        "zoorya_tenant": "YenePharmacy",
+                        "zoorya_product_id": 1509,
+                        "zoorya_linked_at": "2026-06-16T09:19:25.006Z",
+                        "zoorya_last_synced_at": "2026-06-26T10:00:37.153Z",
+                        "zoorya_last_synced_price": 6760,
+                        "zoorya_last_synced_qty": 1,
+                        "created_at": "2025-03-12T12:03:30.448Z",
+                        "updated_at": "2026-06-26T10:00:37.155Z",
+                        "created_by": null,
+                        "updated_by": null,
+                        "status": true
+                    }
+                ],
+                "images": [
+                    {
+                        "id": 248858,
+                        "sku_code": "VR0046202660034",
+                        "image_key": "product_variant_image/36fc5042-c0a0-57ef-b84b-3d902765440d-onead.jpg",
+                        "image_category": "product",
+                        "image_type": "image/jpeg",
+                        "image_code": "46557ac9-c324-4f6d-8633-b6ca42350e2c",
+                        "image_order_key": 0,
+                        "status": 1,
+                        "createdAt": "2025-03-12T12:03:02.508Z",
+                        "updatedAt": "2025-03-12T12:03:02.508Z"
+                    },
+                    {
+                        "id": 248859,
+                        "sku_code": "VR0046202660034",
+                        "image_key": "product_variant_image/e0038f9a-212a-5185-b8a1-4cb60998ae67-onead.jpg",
+                        "image_category": "product",
+                        "image_type": "image/jpeg",
+                        "image_code": "53eb4e32-731c-460b-b55e-395db61d2c74",
+                        "image_order_key": 0,
+                        "status": 1,
+                        "createdAt": "2025-03-12T12:03:13.228Z",
+                        "updatedAt": "2025-03-12T12:03:13.228Z"
+                    }
+                ]
+            }
+        ],
+        "product_bundle": [],
+        "product_subscription": null,
+        "categories": [
+            {
+                "id": 99,
+                "name": "Vitamins and Supplements",
+                "description": "Vitamins & Supplements",
+                "image": "https://supertal-bucket.s3.amazonaws.com/8d639e6a-1fee-5406-ace5-e4a9a2161362.png",
+                "createdAt": "2024-02-24T07:19:11.000Z",
+                "updatedAt": "2024-05-02T13:42:31.678Z"
+            },
+            {
+                "id": 112,
+                "name": "Over The Counter",
+                "description": "Over the counter ",
+                "image": "https://supertal-bucket.s3.amazonaws.com/8552d26c-e440-5aa1-a87a-0fb856b784c7.png",
+                "createdAt": "2024-05-09T11:42:12.874Z",
+                "updatedAt": "2024-05-15T07:52:35.393Z"
+            }
+        ],
+        "ProductSubCategory": [
+            {
+                "id": 79,
+                "name": "Supplements",
+                "description": "-",
+                "image": "https://supertal-bucket.s3.amazonaws.com/dea9dc6c-95fd-5fe2-83aa-a4eaf3f4d8bf.png",
+                "categoryId": 99,
+                "createdAt": "2024-03-15T07:03:49.000Z",
+                "updatedAt": "2024-04-30T14:28:46.870Z",
+                "productId": 5490
+            },
+            {
+                "id": 80,
+                "name": "Vitamins",
+                "description": "-",
+                "image": "https://supertal-bucket.s3.amazonaws.com/9b9b6526-5298-5b0c-b189-b07246707896.png",
+                "categoryId": 99,
+                "createdAt": "2024-03-15T07:04:29.000Z",
+                "updatedAt": "2024-04-30T14:29:45.099Z",
+                "productId": 5568
+            }
+        ],
+        "alreadyInWishlist": false
+    },
+    {
+        "id": 5705,
+        "sku": "A000246",
+        "name": "Primolut-N  Tablet",
+        "description": "Promolut -N is an effective hormonal medication used to help manage irregular menstrual cycles and certain menstrual-related conditions.\n Each tablet contains norethisterone, a synthetic form of progesterone that supports menstrual cycle regulation and may be prescribed for conditions such as abnormal uterine bleeding, endometriosis, and other hormone-related menstrual disorders. \nPrimolut N should be used only under the guidance of a qualified healthcare professional.",
+        "description_html": "<ul><li>Promolut -N is an effective hormonal medication used to help manage irregular menstrual cycles and certain menstrual-related conditions.</li><li>Each tablet contains norethisterone, a synthetic form of progesterone that supports menstrual cycle regulation and may be prescribed for conditions such as abnormal uterine bleeding, endometriosis, and other hormone-related menstrual disorders.&nbsp;</li><li>Primolut N should be used only under the guidance of a qualified healthcare professional.</li></ul>",
+        "retail_price": null,
+        "company_supply_price": null,
+        "tax_rate": null,
+        "tax_name": null,
+        "product_type": "Variable",
+        "product_brand": null,
+        "product_tags": null,
+        "product_suppliers": null,
+        "product_code": null,
+        "supplier_code": null,
+        "usage": "",
+        "is_bundle": false,
+        "is_featured": false,
+        "is_deliverable": true,
+        "vendor": "YeneHealth",
+        "require_serial": true,
+        "require_prescription": false,
+        "track_inventory": true,
+        "active": true,
+        "created_by": null,
+        "updated_by": null,
+        "created_at": "2024-05-15T08:54:43.109Z",
+        "updated_at": "2026-06-12T12:39:55.727Z",
+        "rating": 0,
+        "delete": false,
+        "localization": [
+            {
+                "name": "Promulut-N ",
+                "language": "english",
+                "description": "Promolut N is an effective hormonal medication designed to treat and manage irregular menstrual cycles and associated disorders. Each tablet contains Norethisterone, a synthetic form of progesterone, which helps in stabilizing menstrual patterns and relieving symptoms of premenstrual syndrome and endometriosis. Ideal for women seeking a reliable solution for menstrual regulation."
+            }
+        ],
+        "seo_title": null,
+        "seo_keywords": null,
+        "seo_img_alt": null,
+        "seo_summary": null,
+        "seo_content": null,
+        "product_meta_description": null,
+        "product_meta_keywords": null,
+        "seo_original_url": null,
+        "seo_canonical_url": null,
+        "product_tag": [
+            {
+                "slug": "-",
+                "title": "#",
+                "description": "#",
+                "count": 0,
+                "createdAt": "2024-09-13T16:43:49.000Z",
+                "categoryId": null
+            },
+            {
+                "slug": "-menstrualhealth",
+                "title": "#MenstrualHealth",
+                "description": "#MenstrualHealth",
+                "count": 0,
+                "createdAt": "2026-06-12T12:39:55.000Z",
+                "categoryId": null
+            },
+            {
+                "slug": "-primolut",
+                "title": "#Primolut",
+                "description": "#Primolut",
+                "count": 0,
+                "createdAt": "2026-06-12T12:39:55.000Z",
+                "categoryId": null
+            },
+            {
+                "slug": "-primolutn",
+                "title": "#PrimolutN",
+                "description": "#PrimolutN",
+                "count": 0,
+                "createdAt": "2026-06-12T12:39:55.000Z",
+                "categoryId": null
+            },
+            {
+                "slug": "-womenshealth",
+                "title": "#womenshealth",
+                "description": "#womenshealth",
+                "count": 0,
+                "createdAt": "2025-03-24T11:51:24.000Z",
+                "categoryId": null
+            }
+        ],
+        "product_variants": [
+            {
+                "id": 5376,
+                "sku": "A00024600920314",
+                "initial_sku": "A000246",
+                "description": null,
+                "description_html": null,
+                "retail_price": 1021,
+                "discounted_price": null,
+                "additionalDetails": null,
+                "createdAt": "2024-05-15T08:54:43.109Z",
+                "updatedAt": "2026-06-12T06:26:43.764Z",
+                "localization": [
+                    {
+                        "language": "english",
+                        "description": ""
+                    }
+                ],
+                "isPublishedToTelegram": false,
+                "isPublishedToMobile": false,
+                "status": true,
+                "productStocks": [
+                    {
+                        "id": 1411,
+                        "product_id": null,
+                        "sku": "A00024600920314",
+                        "store_id": 4,
+                        "quantity": 3,
+                        "reserved": 0,
+                        "in_transit_orders": 0,
+                        "in_transit_transfers": 0,
+                        "requires_sync": false,
+                        "zoorya_tenant": null,
+                        "zoorya_product_id": null,
+                        "zoorya_linked_at": null,
+                        "zoorya_last_synced_at": null,
+                        "zoorya_last_synced_price": null,
+                        "zoorya_last_synced_qty": null,
+                        "created_at": "2026-06-12T06:30:40.942Z",
+                        "updated_at": "2026-06-12T12:35:51.489Z",
+                        "created_by": null,
+                        "updated_by": null,
+                        "status": true
+                    }
+                ],
+                "images": [
+                    {
+                        "id": 249783,
+                        "sku_code": "A00024600920314",
+                        "image_key": "product_variant_image/b84affba-946f-57a3-bca8-5058aa86ae5e-2026Y.png",
+                        "image_category": "product",
+                        "image_type": "image/png",
+                        "image_code": "b7b6b2de-c5c6-427c-b5e5-aa8b067f99c0",
+                        "image_order_key": 0,
+                        "status": 1,
+                        "createdAt": "2026-06-12T12:35:35.316Z",
+                        "updatedAt": "2026-06-12T12:35:35.316Z"
+                    }
+                ]
+            }
+        ],
+        "product_bundle": [],
+        "product_subscription": null,
+        "categories": [
+            {
+                "id": 88,
+                "name": "Menstrual & Feminine Care",
+                "description": "Menstrual & Feminine Care",
+                "image": "https://supertal-bucket.s3.amazonaws.com/286c2e0f-4201-5cb7-a29e-3de3ac175b25.png",
+                "createdAt": "2024-02-24T07:18:30.000Z",
+                "updatedAt": "2024-05-02T13:43:11.492Z"
+            }
+        ],
+        "ProductSubCategory": [
+            {
+                "id": 113,
+                "name": "Prescription drugs",
+                "description": "undefined",
+                "image": "https://supertal-bucket.s3.amazonaws.com/7e5830db-dd13-5aad-a08a-7fbf7b27e5e5.jpg",
+                "categoryId": 125,
+                "createdAt": "2026-03-18T11:44:26.641Z",
+                "updatedAt": "2026-03-18T11:44:26.641Z",
+                "productId": null
+            }
+        ],
+        "alreadyInWishlist": false
+    },
+    {
+        "id": 6471,
+        "sku": "VR00853",
+        "name": "Imuran -Azathioprine",
+        "description": "Imuran (azathioprine) is a film-coated tablet that suppresses the immune system. It is used to:\n\nPrevent organ transplant rejection\nTreat autoimmune diseases (like rheumatoid arthritis and lupus)\n\n\n\n",
+        "description_html": "Imuran (azathioprine) is a film-coated tablet that suppresses the immune system. It is used to:\n\nPrevent organ transplant rejection\nTreat autoimmune diseases (like rheumatoid arthritis and lupus)\n\n\n\n",
+        "retail_price": null,
+        "company_supply_price": null,
+        "tax_rate": null,
+        "tax_name": null,
+        "product_type": "Variable",
+        "product_brand": null,
+        "product_tags": null,
+        "product_suppliers": null,
+        "product_code": null,
+        "supplier_code": null,
+        "usage": "",
+        "is_bundle": false,
+        "is_featured": false,
+        "is_deliverable": true,
+        "vendor": "YeneHealth",
+        "require_serial": true,
+        "require_prescription": false,
+        "track_inventory": true,
+        "active": true,
+        "created_by": null,
+        "updated_by": null,
+        "created_at": "2026-04-27T06:48:31.580Z",
+        "updated_at": "2026-06-12T08:51:47.012Z",
+        "rating": 0,
+        "delete": false,
+        "localization": [],
+        "seo_title": null,
+        "seo_keywords": null,
+        "seo_img_alt": null,
+        "seo_summary": null,
+        "seo_content": null,
+        "product_meta_description": null,
+        "product_meta_keywords": null,
+        "seo_original_url": null,
+        "seo_canonical_url": null,
+        "product_tag": [
+            {
+                "slug": "-imuran-azathioprine-immunosuppressant",
+                "title": "#Imuran #Azathioprine #Immunosuppressant",
+                "description": "#Imuran #Azathioprine #Immunosuppressant",
+                "count": 0,
+                "createdAt": "2026-04-27T06:48:31.000Z",
+                "categoryId": null
+            }
+        ],
+        "product_variants": [
+            {
+                "id": 6227,
+                "sku": "VR008530030",
+                "initial_sku": "VR00853",
+                "description": null,
+                "description_html": null,
+                "retail_price": 1250,
+                "discounted_price": null,
+                "additionalDetails": null,
+                "createdAt": "2026-04-27T07:12:57.277Z",
+                "updatedAt": "2026-04-27T07:12:57.277Z",
+                "localization": null,
+                "isPublishedToTelegram": false,
+                "isPublishedToMobile": false,
+                "status": true,
+                "productStocks": [
+                    {
+                        "id": 1371,
+                        "product_id": null,
+                        "sku": "VR008530030",
+                        "store_id": 16,
+                        "quantity": 10,
+                        "reserved": 0,
+                        "in_transit_orders": 11,
+                        "in_transit_transfers": 0,
+                        "requires_sync": false,
+                        "zoorya_tenant": null,
+                        "zoorya_product_id": null,
+                        "zoorya_linked_at": null,
+                        "zoorya_last_synced_at": null,
+                        "zoorya_last_synced_price": null,
+                        "zoorya_last_synced_qty": null,
+                        "created_at": "2026-04-27T07:14:06.374Z",
+                        "updated_at": "2026-05-28T13:42:41.588Z",
+                        "created_by": null,
+                        "updated_by": null,
+                        "status": true
+                    }
+                ],
+                "images": [
+                    {
+                        "id": 249697,
+                        "sku_code": "VR008530030",
+                        "image_key": "product_variant_image/b365d819-44cc-50bb-9b25-e82bfe97e9dd-2026Y.png",
+                        "image_category": "product",
+                        "image_type": "image/png",
+                        "image_code": "46690165-16fe-4675-a81b-59256c152439",
+                        "image_order_key": 0,
+                        "status": 1,
+                        "createdAt": "2026-04-27T07:13:26.425Z",
+                        "updatedAt": "2026-04-27T07:13:26.425Z"
+                    }
+                ]
+            }
+        ],
+        "product_bundle": [],
+        "product_subscription": null,
+        "categories": [
+            {
+                "id": 100,
+                "name": "Prescription Medicine",
+                "description": "Prescription Medicine ",
+                "image": "https://supertal-bucket.s3.amazonaws.com/87b93f66-ae40-58a9-b1bf-7259381c6fef.png",
+                "createdAt": "2024-03-13T01:29:37.000Z",
+                "updatedAt": "2024-05-02T13:42:12.281Z"
+            }
+        ],
+        "ProductSubCategory": [
+            {
+                "id": 113,
+                "name": "Prescription drugs",
+                "description": "undefined",
+                "image": "https://supertal-bucket.s3.amazonaws.com/7e5830db-dd13-5aad-a08a-7fbf7b27e5e5.jpg",
+                "categoryId": 125,
+                "createdAt": "2026-03-18T11:44:26.641Z",
+                "updatedAt": "2026-03-18T11:44:26.641Z",
+                "productId": null
+            }
+        ],
+        "alreadyInWishlist": false
+    },
+    {
+        "id": 5907,
+        "sku": "VR00392",
+        "name": "Sea Moss Gel",
+        "description": "Our sea moss gel is a nutrient-rich superfood derived from natural sea moss. It's a source of iodine, potassium, calcium, magnesium, and other vital nutrients that may support thyroid health, boost immunity, promote healthy digestion, and nourish your skin.   \n",
+        "description_html": "Our sea moss gel is a nutrient-rich superfood derived from natural sea moss. It's a source of iodine, potassium, calcium, magnesium, and other vital nutrients that may support thyroid health, boost immunity, promote healthy digestion, and nourish your skin.   \n",
+        "retail_price": null,
+        "company_supply_price": null,
+        "tax_rate": null,
+        "tax_name": null,
+        "product_type": "Variable",
+        "product_brand": null,
+        "product_tags": null,
+        "product_suppliers": null,
+        "product_code": null,
+        "supplier_code": null,
+        "usage": "",
+        "is_bundle": false,
+        "is_featured": false,
+        "is_deliverable": true,
+        "vendor": "YeneHealth",
+        "require_serial": true,
+        "require_prescription": false,
+        "track_inventory": true,
+        "active": true,
+        "created_by": null,
+        "updated_by": null,
+        "created_at": "2024-04-21T08:47:25.271Z",
+        "updated_at": "2026-06-03T09:30:10.640Z",
+        "rating": 0,
+        "delete": false,
+        "localization": [
+            {
+                "language": "english"
+            }
+        ],
+        "seo_title": null,
+        "seo_keywords": null,
+        "seo_img_alt": null,
+        "seo_summary": null,
+        "seo_content": null,
+        "product_meta_description": null,
+        "product_meta_keywords": null,
+        "seo_original_url": null,
+        "seo_canonical_url": null,
+        "product_tag": [
+            {
+                "slug": "-seamoss",
+                "title": "#seamoss",
+                "description": "#seamoss",
+                "count": 0,
+                "createdAt": "2024-04-21T08:47:25.000Z",
+                "categoryId": null
+            },
+            {
+                "slug": "-superfood",
+                "title": "#superfood",
+                "description": "#superfood",
+                "count": 0,
+                "createdAt": "2024-04-21T08:47:25.000Z",
+                "categoryId": null
+            }
+        ],
+        "product_variants": [
+            {
+                "id": 5575,
+                "sku": "A0001200098",
+                "initial_sku": "A000120",
+                "description": null,
+                "description_html": null,
+                "retail_price": 350,
+                "discounted_price": null,
+                "additionalDetails": null,
+                "createdAt": "2024-10-18T11:23:46.290Z",
+                "updatedAt": "2026-02-18T08:35:18.288Z",
+                "localization": [],
+                "isPublishedToTelegram": false,
+                "isPublishedToMobile": false,
+                "status": true,
+                "productStocks": [
+                    {
+                        "id": 687,
+                        "product_id": null,
+                        "sku": "A0001200098",
+                        "store_id": 4,
+                        "quantity": 10,
+                        "reserved": 0,
+                        "in_transit_orders": 15,
+                        "in_transit_transfers": 0,
+                        "requires_sync": false,
+                        "zoorya_tenant": null,
+                        "zoorya_product_id": null,
+                        "zoorya_linked_at": null,
+                        "zoorya_last_synced_at": null,
+                        "zoorya_last_synced_price": null,
+                        "zoorya_last_synced_qty": null,
+                        "created_at": "2024-10-18T11:23:46.297Z",
+                        "updated_at": "2026-04-22T05:40:24.493Z",
+                        "created_by": null,
+                        "updated_by": null,
+                        "status": true
+                    }
+                ],
+                "images": [
+                    {
+                        "id": 248477,
+                        "sku_code": "A0001200098",
+                        "image_key": "products/A0001200098/A0001200098_363d8705-6d61-490f-bd9a-347305fa09f9.png",
+                        "image_category": null,
+                        "image_type": null,
+                        "image_code": null,
+                        "image_order_key": 1,
+                        "status": 1,
+                        "createdAt": "2024-10-18T11:23:48.399Z",
+                        "updatedAt": "2024-10-18T11:23:48.399Z"
+                    },
+                    {
+                        "id": 248478,
+                        "sku_code": "A0001200098",
+                        "image_key": "products/A0001200098/A0001200098_8573fbca-3f7e-439a-997b-7f4b22df6ae0.png",
+                        "image_category": null,
+                        "image_type": null,
+                        "image_code": null,
+                        "image_order_key": 1,
+                        "status": 1,
+                        "createdAt": "2024-10-18T11:24:05.160Z",
+                        "updatedAt": "2024-10-18T11:24:05.160Z"
+                    }
+                ]
+            }
+        ],
+        "product_bundle": [],
+        "product_subscription": null,
+        "categories": [
+            {
+                "id": 66,
+                "name": "Sexual Health",
+                "description": "Sexual Health",
+                "image": "https://supertal-bucket.s3.amazonaws.com/1e9d71a1-fee8-5c4a-8ca4-ec8680cb8378.png",
+                "createdAt": "2024-01-03T05:28:16.000Z",
+                "updatedAt": "2024-05-02T13:42:33.710Z"
+            },
+            {
+                "id": 112,
+                "name": "Over The Counter",
+                "description": "Over the counter ",
+                "image": "https://supertal-bucket.s3.amazonaws.com/8552d26c-e440-5aa1-a87a-0fb856b784c7.png",
+                "createdAt": "2024-05-09-11T42:12.874Z",
+                "updatedAt": "2024-05-15T07:52:35.393Z"
+            }
+        ],
+        "ProductSubCategory": [
+            {
+                "id": 93,
+                "name": "Condoms and Contraceptives ",
+                "description": "Condoms",
+                "image": "https://supertal-bucket.s3.amazonaws.com/0d3b6fe7-01f6-5395-8099-e001ef4b5d8e.png",
+                "categoryId": 66,
+                "createdAt": "2024-04-22T10:54:21.051Z",
+                "updatedAt": "2024-05-15T09:13:28.954Z",
+                "productId": 5575
+            }
+        ],
+        "alreadyInWishlist": false
+    },
+    {
+        "id": 5572,
+        "sku": "A000117",
+        "name": "Trojan Ecstacy-Ultra Ribbed",
+        "description": "Condoms with an unique design and ribbed texture providing additional satisfaction. Made of premium latex and lubricated for extra comfort and protection. To prevent sexually transmitted illnesses and pregnancy, follow the directions carefully. Grooved ridges provide stimulation. Pre-coated in silky smooth lubricant tapered base for secure fit reservoir end to reduce the risk of breaking.",
+        "description_html": "Condoms with an unique design and ribbed texture providing additional satisfaction. Made of premium latex and lubricated for extra comfort and protection. To prevent sexually transmitted illnesses and pregnancy, follow the directions carefully. Grooved ridges provide stimulation. Pre-coated in silky smooth lubricant tapered base for secure fit reservoir end to reduce the risk of breaking.",
+        "retail_price": null,
+        "company_supply_price": null,
+        "tax_rate": null,
+        "tax_name": null,
+        "product_type": "Variable",
+        "product_brand": null,
+        "product_tags": null,
+        "product_suppliers": null,
+        "product_code": null,
+        "supplier_code": null,
+        "usage": "",
+        "is_bundle": false,
+        "is_featured": false,
+        "is_deliverable": true,
+        "vendor": "YeneHealth",
+        "require_serial": true,
+        "require_prescription": false,
+        "track_inventory": true,
+        "active": true,
+        "created_by": null,
+        "updated_by": null,
+        "created_at": "2024-04-21T08:44:06.500Z",
+        "updated_at": "2026-06-03T09:28:59.266Z",
+        "rating": 0,
+        "delete": false,
+        "localization": [
+            {
+                "language": "english"
+            }
+        ],
+        "seo_title": null,
+        "seo_keywords": null,
+        "seo_img_alt": null,
+        "seo_summary": null,
+        "seo_content": null,
+        "product_meta_description": null,
+        "product_meta_keywords": null,
+        "seo_original_url": null,
+        "seo_canonical_url": null,
+        "product_tag": [
+            {
+                "slug": "condoms",
+                "title": "condoms",
+                "description": "condoms",
+                "count": 0,
+                "createdAt": "2024-04-30T08:07:11.000Z",
+                "categoryId": null
+            },
+            {
+                "slug": "contraceptive",
+                "title": "contraceptive",
+                "description": "contraceptive",
+                "count": 0,
+                "createdAt": "2024-04-30T08:07:11.000Z",
+                "categoryId": null
+            },
+            {
+                "slug": "trojan",
+                "title": "trojan",
+                "description": "trojan",
+                "count": 0,
+                "createdAt": "2024-04-30T08:07:11.000Z",
+                "categoryId": null
+            },
+            {
+                "slug": "ultra-ribbed",
+                "title": "ultra-ribbed",
+                "description": "ultra-ribbed",
+                "count": 0,
+                "createdAt": "2024-04-30T08:07:11.000Z",
+                "categoryId": null
+            },
+            {
+                "slug": "yenehealth",
+                "title": "yenehealth",
+                "description": "yenehealth",
+                "count": 0,
+                "createdAt": "2024-04-25T08:36:39.000Z",
+                "categoryId": null
+            }
+        ],
+        "product_variants": [
+            {
+                "id": 5566,
+                "sku": "A0001170098",
+                "initial_sku": "A000117",
+                "description": null,
+                "description_html": null,
+                "retail_price": 350,
+                "discounted_price": null,
+                "additionalDetails": null,
+                "createdAt": "2024-10-18T11:14:52.826Z",
+                "updatedAt": "2026-02-18T08:34:56.492Z",
+                "localization": [],
+                "isPublishedToTelegram": false,
+                "isPublishedToMobile": false,
+                "status": true,
+                "productStocks": [
+                    {
+                        "id": 684,
+                        "product_id": null,
+                        "sku": "A0001170098",
+                        "store_id": 4,
+                        "quantity": 28,
+                        "reserved": 0,
+                        "in_transit_orders": 6,
+                        "in_transit_transfers": 0,
+                        "requires_sync": false,
+                        "zoorya_tenant": null,
+                        "zoorya_product_id": null,
+                        "zoorya_linked_at": null,
+                        "zoorya_last_synced_at": null,
+                        "zoorya_last_synced_price": null,
+                        "zoorya_last_synced_qty": null,
+                        "created_at": "2024-10-18T11:14:52.833Z",
+                        "updated_at": "2026-04-21T18:29:56.478Z",
+                        "created_by": null,
+                        "updated_by": null,
+                        "status": true
+                    }
+                ],
+                "images": [
+                    {
+                        "id": 248472,
+                        "sku_code": "A0001170098",
+                        "image_key": "products/A0001170098/A0001170098_486b4a6f-42ec-4a3d-8f94-0497e75c16c4.png",
+                        "image_category": null,
+                        "image_type": null,
+                        "image_code": null,
+                        "image_order_key": 1,
+                        "status": 1,
+                        "createdAt": "2024-10-18T11:14:56.935Z",
+                        "updatedAt": "2024-10-18T11:14:56.935Z"
+                    }
+                ]
+            }
+        ],
+        "product_bundle": [],
+        "product_subscription": null,
+        "categories": [
+            {
+                "id": 66,
+                "name": "Sexual Health",
+                "description": "Sexual Health",
+                "image": "https://supertal-bucket.s3.amazonaws.com/1e9d71a1-fee8-5c4a-8ca4-ec8680cb8378.png",
+                "createdAt": "2024-01-03T05:28:16.000Z",
+                "updatedAt": "2024-05-02T13:42:33.710Z"
+            },
+            {
+                "id": 112,
+                "name": "Over The Counter",
+                "description": "Over the counter ",
+                "image": "https://supertal-bucket.s3.amazonaws.com/8552d26c-e440-5aa1-a87a-0fb856b784c7.png",
+                "createdAt": "2024-05-09T11:42:12.874Z",
+                "updatedAt": "2024-05-15T07:52:35.393Z"
+            }
+        ],
+        "ProductSubCategory": [
+            {
+                "id": 93,
+                "name": "Condoms and Contraceptives ",
+                "description": "Condoms",
+                "image": "https://supertal-bucket.s3.amazonaws.com/0d3b6fe7-01f6-5395-8099-e001ef4b5d8e.png",
+                "categoryId": 66,
+                "createdAt": "2024-04-22T10:54:21.051Z",
+                "updatedAt": "2024-05-15T09:13:28.954Z",
+                "productId": 5575
+            }
+        ],
+        "alreadyInWishlist": false
+    },
+    {
+        "id": 5847,
+        "sku": "VR00339",
+        "name": "kare Moringa Powder",
+        "description": "Moringa powder, a nutrient-dense superfood, is packed with essential vitamins, minerals, and antioxidants. Derived from the leaves of the Moringa tree, it supports overall well-being, boosts energy levels, and promotes a healthy immune system.",
+        "description_html": "<p>Moringa powder, a nutrient-dense superfood, is packed with essential vitamins, minerals, and antioxidants. </p><p>Derived from the leaves of the Moringa tree, it supports overall well-being, boosts energy levels, and promotes a healthy immune system.</p>",
+        "retail_price": null,
+        "company_supply_price": null,
+        "tax_rate": null,
+        "tax_name": null,
+        "product_type": "Variable",
+        "product_brand": null,
+        "product_tags": null,
+        "product_suppliers": null,
+        "product_code": null,
+        "supplier_code": null,
+        "usage": "",
+        "is_bundle": false,
+        "is_featured": false,
+        "is_deliverable": true,
+        "vendor": "YeneHealth",
+        "require_serial": true,
+        "require_prescription": false,
+        "track_inventory": true,
+        "active": true,
+        "created_by": null,
+        "updated_by": null,
+        "created_at": "2024-11-25T13:22:30.195Z",
+        "updated_at": "2026-06-03T09:26:57.136Z",
+        "rating": 0,
+        "delete": false,
+        "localization": [
+            {
+                "language": ""
+            }
+        ],
+        "seo_title": null,
+        "seo_keywords": null,
+        "seo_img_alt": null,
+        "seo_summary": null,
+        "seo_content": null,
+        "product_meta_description": null,
+        "product_meta_keywords": null,
+        "seo_original_url": null,
+        "seo_canonical_url": null,
+        "product_tag": [
+            {
+                "slug": "-moringapowder",
+                "title": "#moringapowder",
+                "description": "#moringapowder",
+                "count": 0,
+                "createdAt": "2024-11-25T13:22:30.000Z",
+                "categoryId": null
+            },
+            {
+                "slug": "-organic",
+                "title": "#organic",
+                "description": "#organic",
+                "count": 0,
+                "createdAt": "2024-11-25T13:22:30.000Z",
+                "categoryId": null
+            }
+        ],
+        "product_variants": [
+            {
+                "id": 5606,
+                "sku": "VR003390014",
+                "initial_sku": "VR00339",
+                "description": null,
+                "description_html": null,
+                "retail_price": 400,
+                "discounted_price": null,
+                "additionalDetails": null,
+                "createdAt": "2024-11-25T13:22:47.543Z",
+                "updatedAt": "2025-04-01T12:16:22.787Z",
+                "localization": [],
+                "isPublishedToTelegram": false,
+                "isPublishedToMobile": false,
+                "status": true,
+                "productStocks": [
+                    {
+                        "id": 715,
+                        "product_id": null,
+                        "sku": "VR003390014",
+                        "store_id": 15,
+                        "quantity": 5,
+                        "reserved": 0,
+                        "in_transit_orders": 28,
+                        "in_transit_transfers": 0,
+                        "requires_sync": false,
+                        "zoorya_tenant": null,
+                        "zoorya_product_id": null,
+                        "zoorya_linked_at": null,
+                        "zoorya_last_synced_at": null,
+                        "zoorya_last_synced_price": null,
+                        "zoorya_last_synced_qty": null,
+                        "created_at": "2024-11-25T13:23:46.147Z",
+                        "updated_at": "2026-06-03T09:00:09.936Z",
+                        "created_by": null,
+                        "updated_by": null,
+                        "status": true
+                    }
+                ],
+                "images": [
+                    {
+                        "id": 248539,
+                        "sku_code": "VR003390014",
+                        "image_key": "product_variant_image/85aa92b9-346a-5ab1-856b-a3880051e624-Moringa.jpg",
+                        "image_category": "product",
+                        "image_type": "image/jpeg",
+                        "image_code": "7f7eff75-c94f-4431-9791-87c1218b2b7d",
+                        "image_order_key": 0,
+                        "status": 1,
+                        "createdAt": "2024-11-25T13:22:59.340Z",
+                        "updatedAt": "2024-11-25T13:22:59.340Z"
+                    },
+                    {
+                        "id": 248540,
+                        "sku_code": "VR003390014",
+                        "image_key": "product_variant_image/8d1738ac-0378-513e-89c1-7246ad3332b0-Moringa.jpg",
+                        "image_category": "product",
+                        "image_type": "image/jpeg",
+                        "image_code": "90b4db9e-ca38-43e0-bc77-6185134b52b8",
+                        "image_order_key": 0,
+                        "status": 1,
+                        "createdAt": "2024-11-25T13:23:22.197Z",
+                        "updatedAt": "2024-11-25T13:23:22.197Z"
+                    }
+                ]
+            }
+        ],
+        "product_bundle": [],
+        "product_subscription": null,
+        "categories": [
+            {
+                "id": 99,
+                "name": "Vitamins and Supplements",
+                "description": "Vitamins & Supplements",
+                "image": "https://supertal-bucket.s3.amazonaws.com/8d639e6a-1fee-5406-ace5-e4a9a2161362.png",
+                "createdAt": "2024-02-24T07:19:11.000Z",
+                "updatedAt": "2024-05-02T13:42:31.678Z"
+            },
+            {
+                "id": 111,
+                "name": "Cough Cold and Flu",
+                "description": "Cough Cold and Flu",
+                "image": "https://supertal-bucket.s3.amazonaws.com/9c23a70f-d62b-5993-8892-c83ae5c4302c.png",
+                "createdAt": "2024-04-23T08:55:06.862Z",
+                "updatedAt": "2024-05-02T13:41:03.630Z"
+            },
+            {
+                "id": 112,
+                "name": "Over The Counter",
+                "description": "Over the counter ",
+                "image": "https://supertal-bucket.s3.amazonaws.com/8552d26c-e440-5aa1-a87a-0fb856b784c7.png",
+                "createdAt": "2024-05-09T11:42:12.874Z",
+                "updatedAt": "2024-05-15T07:52:35.393Z"
+            }
+        ],
+        "ProductSubCategory": [
+            {
+                "id": 79,
+                "name": "Supplements",
+                "description": "-",
+                "image": "https://supertal-bucket.s3.amazonaws.com/dea9dc6c-95fd-5fe2-83aa-a4eaf3f4d8bf.png",
+                "categoryId": 99,
+                "createdAt": "2024-03-15T07:03:49.000Z",
+                "updatedAt": "2024-04-30T14:28:46.870Z",
+                "productId": 5490
+            },
+            {
+                "id": 80,
+                "name": "Vitamins",
+                "description": "-",
+                "image": "https://supertal-bucket.s3.amazonaws.com/9b9b6526-5298-5b0c-b189-b07246707896.png",
+                "categoryId": 99,
+                "createdAt": "2024-03-15T07:04:29.000Z",
+                "updatedAt": "2024-04-30T14:29:45.099Z",
+                "productId": 5568
+            }
+        ],
+        "alreadyInWishlist": false
+    },
+    {
+        "id": 6328,
+        "sku": "DG00076",
+        "name": "Mens Wellness Lab Test",
+        "description": "Stay proactive about your health with our Men's Health Panel for those under 40. This targeted panel checks key markers to monitor wellness, energy, and overall vitality.\n\nTests Included:\n\nMyLab Check\n\nVitamin D\n\nMagnesium\n\nFree Testosterone test \n\nRequirements: Fasting for 8–12 hours before the test (avoid over-fasting).\n Results ready in 8 hours.\nBook your Men's Health Panel today and take control of your health with one convenient checkup.",
+        "description_html": "Stay proactive about your health with our Men's Health Panel for those under 40. This targeted panel checks key markers to monitor wellness, energy, and overall vitality.\n\nTests Included:\n\nMyLab Check\n\nVitamin D\n\nMagnesium\n\nFree Testosterone test \n\nRequirements: Fasting for 8–12 hours before the test (avoid over-fasting).\n Results ready in 8 hours.\nBook your Men's Health Panel today and take control of your health with one convenient checkup.",
+        "retail_price": 4000,
+        "company_supply_price": null,
+        "tax_rate": null,
+        "tax_name": null,
+        "product_type": "Digital",
+        "product_brand": null,
+        "product_tags": null,
+        "product_suppliers": null,
+        "product_code": "9857",
+        "supplier_code": null,
+        "usage": "",
+        "is_bundle": false,
+        "is_featured": false,
+        "is_deliverable": false,
+        "vendor": "YeneHealth",
+        "require_serial": true,
+        "require_prescription": false,
+        "track_inventory": true,
+        "active": true,
+        "created_by": null,
+        "updated_by": null,
+        "created_at": "2025-09-24T08:23:46.853Z",
+        "updated_at": "2026-06-03T09:17:08.572Z",
+        "rating": 0,
+        "delete": false,
+        "localization": [],
+        "seo_title": null,
+        "seo_keywords": null,
+        "seo_img_alt": null,
+        "seo_summary": null,
+        "seo_content": null,
+        "product_meta_description": null,
+        "product_meta_keywords": null,
+        "seo_original_url": null,
+        "seo_canonical_url": null,
+        "product_tag": [
+            {
+                "slug": "-discount",
+                "title": "#discount",
+                "description": "#discount",
+                "count": 0,
+                "createdAt": "2024-12-06T07:24:36.000Z",
+                "categoryId": null
+            },
+            {
+                "slug": "-icl",
+                "title": "#ICL",
+                "description": "#ICL",
+                "count": 0,
+                "createdAt": "2025-09-24T07:45:34.000Z",
+                "categoryId": null
+            },
+            {
+                "slug": "-labtest",
+                "title": "#Labtest",
+                "description": "#Labtest",
+                "count": 0,
+                "createdAt": "2025-09-24T07:45:34.000Z",
+                "categoryId": null
+            },
+            {
+                "slug": "-menhealth",
+                "title": "#menhealth",
+                "description": "#menhealth",
+                "count": 0,
+                "createdAt": "2025-02-05T12:29:45.000Z",
+                "categoryId": null
+            }
+        ],
+        "product_variants": [
+            {
+                "id": 6100,
+                "sku": "DG000760098",
+                "initial_sku": "DG00076",
+                "description": null,
+                "description_html": null,
+                "retail_price": 4000,
+                "discounted_price": null,
+                "additionalDetails": null,
+                "createdAt": "2025-09-24T08:24:02.310Z",
+                "updatedAt": "2026-06-23T07:00:02.085Z",
+                "localization": [],
+                "isPublishedToTelegram": false,
+                "isPublishedToMobile": false,
+                "status": true,
+                "productStocks": [
+                    {
+                        "id": 1225,
+                        "product_id": null,
+                        "sku": "DG000760098",
+                        "store_id": 27,
+                        "quantity": 10,
+                        "reserved": 0,
+                        "in_transit_orders": 0,
+                        "in_transit_transfers": 0,
+                        "requires_sync": false,
+                        "zoorya_tenant": null,
+                        "zoorya_product_id": null,
+                        "zoorya_linked_at": null,
+                        "zoorya_last_synced_at": null,
+                        "zoorya_last_synced_price": null,
+                        "zoorya_last_synced_qty": null,
+                        "created_at": "2025-09-24T08:24:47.180Z",
+                        "updated_at": "2026-04-07T07:58:09.214Z",
+                        "created_by": null,
+                        "updated_by": null,
+                        "status": true
+                    }
+                ],
+                "images": [
+                    {
+                        "id": 249579,
+                        "sku_code": "DG000760098",
+                        "image_key": "product_variant_image/eec5e95c-43ea-5179-8c37-2c0f497c9a66-Menbel.jpg",
+                        "image_category": "product",
+                        "image_type": "image/jpeg",
+                        "image_code": "55881ff5-53a1-43a6-90f3-5ac1bd14279f",
+                        "image_order_key": 0,
+                        "status": 1,
+                        "createdAt": "2025-12-30T08:09:13.541Z",
+                        "updatedAt": "2025-12-30T08:09:13.541Z"
+                    }
+                ]
+            }
+        ],
+        "product_bundle": [],
+        "product_subscription": null,
+        "categories": [
+            {
+                "id": 113,
+                "name": "Services",
+                "description": "Services",
+                "image": "https://supertal-bucket.s3.amazonaws.com/b0bd6155-0277-55f8-8afe-0e617318a270.png",
+                "createdAt": "2024-05-23T08:58:28.808Z",
+                "updatedAt": "2024-06-19T06:47:12.791Z"
+            },
+            {
+                "id": 117,
+                "name": "Special Offers",
+                "description": null,
+                "image": "https://supertal-bucket.s3.amazonaws.com/bff218f3-ce23-54cd-81dd-9618df7395ee.png",
+                "createdAt": "2024-06-19T11:56:10.758Z",
+                "updatedAt": "2024-10-14T08:12:33.753Z"
+            }
+        ],
+        "ProductSubCategory": [
+            {
+                "id": 97,
+                "name": "Health and Nutritional  Services ",
+                "description": "Health Services ",
+                "image": "https://supertal-bucket.s3.amazonaws.com/dff57e14-a6c9-5698-aa07-3ead5a5e8b1c.png",
+                "categoryId": 99,
+                "createdAt": "2024-04-23T09:20:23.754Z",
+                "updatedAt": "2024-05-02T13:33:19.929Z",
+                "productId": null
+            }
+        ],
+        "alreadyInWishlist": false
+    },
+    {
+        "id": 6486,
+        "sku": "VR00866",
+        "name": "Gaullac 1 Infant Formula",
+        "description": "Gaullac 1 Infant Formula is specially developed for newborns and infants from birth to 6 months when breastfeeding is unavailable or insufficient. The formula is designed to provide balanced daily nutrition that supports healthy growth and early development. It contains whey protein, DHA, ARA, nucleotides, taurine, choline, lutein, vitamins, and essential minerals.",
+        "description_html": "<ul><li>Gaullac 1 Infant Formula is specially developed for newborns and infants from birth to 6 months when breastfeeding is unavailable or insufficient. The formula is designed to provide balanced daily nutrition that supports healthy growth and early development. It contains whey protein, DHA, ARA, nucleotides, taurine, choline, lutein, vitamins, and essential minerals.</li><li>The formula uses 100% lactose as the main carbohydrate source and contains prebiotics such as GOS and FOS to help support digestion and gut health.</li></ul>",
+        "retail_price": null,
+        "company_supply_price": null,
+        "tax_rate": null,
+        "tax_name": null,
+        "product_type": "Variable",
+        "product_brand": null,
+        "product_tags": null,
+        "product_suppliers": null,
+        "product_code": null,
+        "supplier_code": null,
+        "usage": "",
+        "is_bundle": false,
+        "is_featured": true,
+        "is_deliverable": true,
+        "vendor": "YeneHealth",
+        "require_serial": true,
+        "require_prescription": false,
+        "track_inventory": true,
+        "active": true,
+        "created_by": null,
+        "updated_by": null,
+        "created_at": "2026-05-26T13:48:52.040Z",
+        "updated_at": "2026-06-03T08:57:31.641Z",
+        "rating": 0,
+        "delete": false,
+        "localization": [],
+        "seo_title": null,
+        "seo_keywords": null,
+        "seo_img_alt": null,
+        "seo_summary": null,
+        "seo_content": null,
+        "product_meta_description": null,
+        "product_meta_keywords": null,
+        "seo_original_url": null,
+        "seo_canonical_url": null,
+        "product_tag": [
+            {
+                "slug": "-baby-nutrition",
+                "title": "#Baby Nutrition",
+                "description": "#Baby Nutrition",
+                "count": 0,
+                "createdAt": "2026-06-03T08:33:06.000Z",
+                "categoryId": null
+            },
+            {
+                "slug": "-gaullac-baby-milk",
+                "title": "#Gaullac baby milk ",
+                "description": "#Gaullac baby milk ",
+                "count": 0,
+                "createdAt": "2026-06-03T08:33:06.000Z",
+                "categoryId": null
+            },
+            {
+                "slug": "-healthy-baby",
+                "title": "#Healthy Baby",
+                "description": "#Healthy Baby",
+                "count": 0,
+                "createdAt": "2026-06-03T08:33:06.000Z",
+                "categoryId": null
+            }
+        ],
+        "product_variants": [
+            {
+                "id": 6252,
+                "sku": "VR008660105",
+                "initial_sku": "VR00866",
+                "description": null,
+                "description_html": null,
+                "retail_price": 1000,
+                "discounted_price": null,
+                "additionalDetails": null,
+                "createdAt": "2026-05-26T13:50:21.399Z",
+                "updatedAt": "2026-05-26T13:50:21.399Z",
+                "localization": null,
+                "isPublishedToTelegram": false,
+                "isPublishedToMobile": false,
+                "status": true,
+                "productStocks": [
+                    {
+                        "id": 1404,
+                        "product_id": null,
+                        "sku": "VR008660105",
+                        "store_id": 4,
+                        "quantity": 198,
+                        "reserved": 0,
+                        "in_transit_orders": 3,
+                        "in_transit_transfers": 0,
+                        "requires_sync": false,
+                        "zoorya_tenant": "YeneHealth",
+                        "zoorya_product_id": 4435,
+                        "zoorya_linked_at": "2026-06-11T05:57:03.617Z",
+                        "zoorya_last_synced_at": null,
+                        "zoorya_last_synced_price": null,
+                        "zoorya_last_synced_qty": null,
+                        "created_at": "2026-05-26T13:52:51.686Z",
+                        "updated_at": "2026-06-23T13:37:13.762Z",
+                        "created_by": null,
+                        "updated_by": null,
+                        "status": true
+                    }
+                ],
+                "images": [
+                    {
+                        "id": 249771,
+                        "sku_code": "VR008660105",
+                        "image_key": "product_variant_image/f3cd9946-cdf4-5560-a9a6-3ebe0f7f4bf4-5.png",
+                        "image_category": "product",
+                        "image_type": "image/png",
+                        "image_code": "c770b98f-4377-4ee5-ba6e-1d4d48609954",
+                        "image_order_key": 0,
+                        "status": 1,
+                        "createdAt": "2026-06-03T08:33:41.736Z",
+                        "updatedAt": "2026-06-03T08:33:41.736Z"
+                    },
+                    {
+                        "id": 249773,
+                        "sku_code": "VR008660105",
+                        "image_key": "product_variant_image/1450a5ed-02bb-5bb9-b66e-bd4c4307085f-11.png",
+                        "image_category": "product",
+                        "image_type": "image/png",
+                        "image_code": "12d734fd-c2ce-4b4d-800f-079ebe63a7f9",
+                        "image_order_key": 0,
+                        "status": 1,
+                        "createdAt": "2026-06-03T08:35:48.144Z",
+                        "updatedAt": "2026-06-03T08:35:48.144Z"
+                    }
+                ]
+            }
+        ],
+        "product_bundle": [],
+        "product_subscription": null,
+        "categories": [
+            {
+                "id": 44,
+                "name": "Mommy & Baby",
+                "description": "",
+                "image": "https://supertal-bucket.s3.amazonaws.com/c073573d-2915-5bf4-b1a0-20e158e7cfdf.png",
+                "createdAt": "2023-12-28T12:13:10.000Z",
+                "updatedAt": "2024-05-02T13:41:57.999Z"
+            }
+        ],
+        "ProductSubCategory": [
+            {
+                "id": 87,
+                "name": "Baby Products",
+                "description": "Baby Products",
+                "image": "https://supertal-bucket.s3.amazonaws.com/dd5f1b0f-d2a1-5e03-b23c-2d19f86277ee.png",
+                "categoryId": 44,
+                "createdAt": "2024-04-22T08:32:25.272Z",
+                "updatedAt": "2024-04-30T14:34:14.153Z",
+                "productId": 5584
+            }
+        ],
+        "alreadyInWishlist": false
+    },
+    {
+        "id": 6487,
+        "sku": "VR00867",
+        "name": "Gaullac 2 Follow-On Formula",
+        "description": "Gaullac 2 Follow-On Formula is intended for babies aged 6 to 12 months as part of a mixed weaning diet. This stage formula is designed to support the nutritional needs of older infants during rapid growth and development.",
+        "description_html": "<ul><li>Gaullac 2 Follow-On Formula is intended for babies aged 6 to 12 months as part of a mixed weaning diet. This stage formula is designed to support the nutritional needs of older infants during rapid growth and development.</li><li>It contains skimmed milk, demineralized whey, vegetable oils, DHA, ARA, nucleotides, taurine, L-carnitine, lutein, and prebiotics including fructo-oligosaccharides and galacto-oligosaccharides. The formula also includes iron, calcium, zinc, and a complete vitamin profile to help support bone development, immunity, and brain growth.</li></ul>",
+        "retail_price": null,
+        "company_supply_price": null,
+        "tax_rate": null,
+        "tax_name": null,
+        "product_type": "Variable",
+        "product_brand": null,
+        "product_tags": null,
+        "product_suppliers": null,
+        "product_code": null,
+        "supplier_code": null,
+        "usage": "",
+        "is_bundle": false,
+        "is_featured": true,
+        "is_deliverable": true,
+        "vendor": "YeneHealth",
+        "require_serial": true,
+        "require_prescription": false,
+        "track_inventory": true,
+        "active": true,
+        "created_by": null,
+        "updated_by": null,
+        "created_at": "2026-05-27T11:02:49.350Z",
+        "updated_at": "2026-06-03T08:57:20.163Z",
+        "rating": 0,
+        "delete": false,
+        "localization": [],
+        "seo_title": null,
+        "seo_keywords": null,
+        "seo_img_alt": null,
+        "seo_summary": null,
+        "seo_content": null,
+        "product_meta_description": null,
+        "product_meta_keywords": null,
+        "seo_original_url": null,
+        "seo_canonical_url": null,
+        "product_tag": [
+            {
+                "slug": "-baby-nutrition",
+                "title": "#Baby Nutrition",
+                "description": "#Baby Nutrition",
+                "count": 0,
+                "createdAt": "2026-06-03T08:33:06.000Z",
+                "categoryId": null
+            },
+            {
+                "slug": "-gaullac-baby-milk",
+                "title": "#Gaullac baby milk ",
+                "description": "#Gaullac baby milk ",
+                "count": 0,
+                "createdAt": "2026-06-03T08:33:06.000Z",
+                "categoryId": null
+            },
+            {
+                "slug": "-healthy-baby",
+                "title": "#Healthy Baby",
+                "description": "#Healthy Baby",
+                "count": 0,
+                "createdAt": "2026-06-03T08:33:06.000Z",
+                "categoryId": null
+            }
+        ],
+        "product_variants": [
+            {
+                "id": 6253,
+                "sku": "VR008670105",
+                "initial_sku": "VR00867",
+                "description": null,
+                "description_html": null,
+                "retail_price": 1000,
+                "discounted_price": null,
+                "additionalDetails": null,
+                "createdAt": "2026-05-27T11:04:46.546Z",
+                "updatedAt": "2026-05-27T11:04:46.546Z",
+                "localization": null,
+                "isPublishedToTelegram": false,
+                "isPublishedToMobile": false,
+                "status": true,
+                "productStocks": [
+                    {
+                        "id": 1405,
+                        "product_id": null,
+                        "sku": "VR008670105",
+                        "store_id": 4,
+                        "quantity": 197,
+                        "reserved": 0,
+                        "in_transit_orders": 4,
+                        "in_transit_transfers": 0,
+                        "requires_sync": false,
+                        "zoorya_tenant": "YeneHealth",
+                        "zoorya_product_id": 4436,
+                        "zoorya_linked_at": "2026-06-08T10:03:48.264Z",
+                        "zoorya_last_synced_at": null,
+                        "zoorya_last_synced_price": null,
+                        "zoorya_last_synced_qty": null,
+                        "created_at": "2026-05-27T11:06:01.493Z",
+                        "updated_at": "2026-06-23T13:37:13.761Z",
+                        "created_by": null,
+                        "updated_by": null,
+                        "status": true
+                    }
+                ],
+                "images": [
+                    {
+                        "id": 249770,
+                        "sku_code": "VR008670105",
+                        "image_key": "product_variant_image/70afa35d-8afb-5a66-9ca1-af8c62e76003-6.png",
+                        "image_category": "product",
+                        "image_type": "image/png",
+                        "image_code": "089297da-99f4-412f-a5d2-6065a4771341",
+                        "image_order_key": 0,
+                        "status": 1,
+                        "createdAt": "2026-06-03T08:31:19.237Z",
+                        "updatedAt": "2026-06-03T08:31:19.237Z"
+                    },
+                    {
+                        "id": 249774,
+                        "sku_code": "VR008670105",
+                        "image_key": "product_variant_image/6d10d38a-9c2c-5233-a6d6-67f4a9cfd143-12.png",
+                        "image_category": "product",
+                        "image_type": "image/png",
+                        "image_code": "35fc765c-2092-43b0-912c-643fd2408f99",
+                        "image_order_key": 0,
+                        "status": 1,
+                        "createdAt": "2026-06-03T08:36:08.910Z",
+                        "updatedAt": "2026-06-03T08:36:08.910Z"
+                    }
+                ]
+            }
+        ],
+        "product_bundle": [],
+        "product_subscription": null,
+        "categories": [
+            {
+                "id": 44,
+                "name": "Mommy & Baby",
+                "description": "",
+                "image": "https://supertal-bucket.s3.amazonaws.com/c073573d-2915-5bf4-b1a0-20e158e7cfdf.png",
+                "createdAt": "2023-12-28T12:13:10.000Z",
+                "updatedAt": "2024-05-02T13:41:57.999Z"
+            }
+        ],
+        "ProductSubCategory": [
+            {
+                "id": 87,
+                "name": "Baby Products",
+                "description": "Baby Products",
+                "image": "https://supertal-bucket.s3.amazonaws.com/dd5f1b0f-d2a1-5e03-b23c-2d19f86277ee.png",
+                "categoryId": 44,
+                "createdAt": "2024-04-22T08:32:25.272Z",
+                "updatedAt": "2024-04-30T14:34:14.153Z",
+                "productId": 5584
+            }
+        ],
+        "alreadyInWishlist": false
+    },
+    {
+        "id": 5799,
+        "sku": "A000339",
+        "name": "Kare- Immunity Tea",
+        "description": "Fortify your body against illness with our expertly crafted immunity tea, infused with a powerful blend of adaptogenic herbs. Each sip delivers a concentrated dose of Ashwagandha Root, Mekmeko Root, Holy Basil, Turmeric, Black Pepper, Ginger, Cinnamon, and Green Tea, renowned for their immune-boosting properties.\n\nExperience the invigorating flavors of nature while nourishing your body from within. Our tea is carefully formulated to provide a delicious and convenient way to strengthen your immune system and support overall well-being.",
+        "description_html": "Fortify your body against illness with our expertly crafted immunity tea, infused with a powerful blend of adaptogenic herbs. Each sip delivers a concentrated dose of Ashwagandha Root, Mekmeko Root, Holy Basil, Turmeric, Black Pepper, Ginger, Cinnamon, and Green Tea, renowned for their immune-boosting properties.\n\nExperience the invigorating flavors of nature while nourishing your body from within. Our tea is carefully formulated to provide a delicious and convenient way to strengthen your immune system and support overall well-being.",
+        "retail_price": null,
+        "company_supply_price": null,
+        "tax_rate": null,
+        "tax_name": null,
+        "product_type": "Variable",
+        "product_brand": null,
+        "product_tags": null,
+        "product_suppliers": null,
+        "product_code": null,
+        "supplier_code": null,
+        "usage": "",
+        "is_bundle": false,
+        "is_featured": false,
+        "is_deliverable": true,
+        "vendor": "YeneHealth",
+        "require_serial": true,
+        "require_prescription": false,
+        "track_inventory": true,
+        "active": true,
+        "created_by": null,
+        "updated_by": null,
+        "created_at": "2024-09-10T13:03:37.655Z",
+        "updated_at": "2026-06-03T08:55:55.914Z",
+        "rating": 0,
+        "delete": false,
+        "localization": [
+            {
+                "language": "English"
+            }
+        ],
+        "seo_title": null,
+        "seo_keywords": null,
+        "seo_img_alt": null,
+        "seo_summary": null,
+        "seo_content": null,
+        "product_meta_description": null,
+        "product_meta_keywords": null,
+        "seo_original_url": null,
+        "seo_canonical_url": null,
+        "product_tag": [
+            {
+                "slug": "-herbaltea",
+                "title": "#herbaltea",
+                "description": "#herbaltea",
+                "count": 0,
+                "createdAt": "2025-04-07T10:48:17.000Z",
+                "categoryId": null
+            },
+            {
+                "slug": "-immunity",
+                "title": "#immunity",
+                "description": "#immunity",
+                "count": 0,
+                "createdAt": "2025-02-05T12:09:55.000Z",
+                "categoryId": null
+            },
+            {
+                "slug": "-kare",
+                "title": "#kare",
+                "description": "#kare",
+                "count": 0,
+                "createdAt": "2025-03-26T11:58:34.000Z",
+                "categoryId": null
+            },
+            {
+                "slug": "-tea",
+                "title": "#tea",
+                "description": "#tea",
+                "count": 0,
+                "createdAt": "2025-02-11T12:33:11.000Z",
+                "categoryId": null
+            }
+        ],
+        "product_variants": [
+            {
+                "id": 5534,
+                "sku": "A0003390104",
+                "initial_sku": "A000339",
+                "description": null,
+                "description_html": null,
+                "retail_price": 400,
+                "discounted_price": null,
+                "additionalDetails": null,
+                "createdAt": "2024-09-10T13:03:37.655Z",
+                "updatedAt": "2025-04-07T10:52:43.114Z",
+                "localization": [],
+                "isPublishedToTelegram": false,
+                "isPublishedToMobile": false,
+                "status": true,
+                "productStocks": [
+                    {
+                        "id": 653,
+                        "product_id": null,
+                        "sku": "A0003390104",
+                        "store_id": 15,
+                        "quantity": 5,
+                        "reserved": 0,
+                        "in_transit_orders": 31,
+                        "in_transit_transfers": 0,
+                        "requires_sync": false,
+                        "zoorya_tenant": null,
+                        "zoorya_product_id": null,
+                        "zoorya_linked_at": null,
+                        "zoorya_last_synced_at": null,
+                        "zoorya_last_synced_price": null,
+                        "zoorya_last_synced_qty": null,
+                        "created_at": "2024-09-10T13:03:37.655Z",
+                        "updated_at": "2026-06-03T09:00:57.780Z",
+                        "created_by": null,
+                        "updated_by": null,
+                        "status": true
+                    }
+                ],
+                "images": [
+                    {
+                        "id": 248419,
+                        "sku_code": "A0003390104",
+                        "image_key": "products/A0003390104/A0003390104_71efa73c-7dd6-4b12-96f6-fa66c1501e80.jpg",
+                        "image_category": null,
+                        "image_type": null,
+                        "image_code": null,
+                        "image_order_key": 1,
+                        "status": 1,
+                        "createdAt": "2024-09-10T13:04:30.380Z",
+                        "updatedAt": "2024-09-10T13:04:30.380Z"
+                    }
+                ]
+            }
+        ],
+        "product_bundle": [],
+        "product_subscription": null,
+        "categories": [
+            {
+                "id": 112,
+                "name": "Over The Counter",
+                "description": "Over the counter ",
+                "image": "https://supertal-bucket.s3.amazonaws.com/8552d26c-e440-5aa1-a87a-0fb856b784c7.png",
+                "createdAt": "2024-05-09T11:42:12.874Z",
+                "updatedAt": "2024-05-15T07:52:35.393Z"
+            }
+        ],
+        "ProductSubCategory": [
+            {
+                "id": 79,
+                "name": "Supplements",
+                "description": "-",
+                "image": "https://supertal-bucket.s3.amazonaws.com/dea9dc6c-95fd-5fe2-83aa-a4eaf3f4d8bf.png",
+                "categoryId": 99,
+                "createdAt": "2024-03-15T07:03:49.000Z",
+                "updatedAt": "2024-04-30T14:28:46.870Z",
+                "productId": 5490
+            }
+        ],
+        "alreadyInWishlist": false
+    }
+]
