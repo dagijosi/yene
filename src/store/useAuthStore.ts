@@ -18,7 +18,13 @@ export const useAuthStore = create<AuthState>()(
       loginAsGuest: () => {
         console.log('Logging in as guest...');
         set({
-          user: { id: 'guest', name: 'Guest', email: 'guest@example.com', role: 'guest' },
+          user: { 
+            id: 'guest', 
+            name: 'Guest', 
+            email: 'guest@example.com', 
+            role: 'guest',
+            permissions: []
+          },
           isAuthenticated: true,
           isLoading: false
         });
