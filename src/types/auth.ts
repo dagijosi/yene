@@ -22,6 +22,7 @@ export interface AuthState {
   isAuthenticated: boolean;
   isLoading: boolean;
   login: (user: User) => void;
+  loginAsGuest: () => void;
   logout: () => void;
   updateUser: (user: Partial<User>) => void;
 }
